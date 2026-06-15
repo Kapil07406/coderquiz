@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoderQuiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  
+
+    <div class="container">
+
+    <h1>💻 CoderQuiz</h1>
+    <p class="tagline">Learn • Practice • Succeed</p>
+
+        <!-- Student Details -->
+        <div id="home-page">
+
+            <input type="text" id="studentName" placeholder="Enter Your Name">
+
+            <select id="subject">
+                <option value="">Select Subject</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+                <option value="bootstrap">Bootstrap</option>
+                <option value="python">Python</option>
+            </select>
+
+            <button id="startBtn">Start Quiz</button>
+
+        </div>
+
+        <!-- Quiz Section -->
+        <div id="quiz-box" style="display:none;">
+
+            <h2 id="question">Question Here</h2>
+
+            <div class="options">
+
+                <button class="option-btn" onclick="checkAnswer(this)">
+                    Option 1
+                </button>
+
+                <button class="option-btn" onclick="checkAnswer(this)">
+                    Option 2
+                </button>
+
+                <button class="option-btn" onclick="checkAnswer(this)">
+                    Option 3
+                </button>
+
+                <button class="option-btn" onclick="checkAnswer(this)">
+                    Option 4
+                </button>
+
+            </div>
+
+            <button id="nextBtn">Next Question</button>
+
+        </div>
+
+        <!-- Result Section -->
+        <div id="result-box" style="display:none;">
+
+            <h2>Quiz Completed 🎉</h2>
+
+            <h3 id="studentResult"></h3>
+
+            <h1 id="score"></h1>
+
+            <button onclick="location.reload()">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
